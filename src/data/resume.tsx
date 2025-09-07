@@ -39,7 +39,7 @@ summary: "I’m a passionate **Software Engineer** and **Freelancer** with a sol
     "GitHub"
   ],
   navbar: [
-    { href: "https://flowcv.com/resume/dus4f2v67p", icon: CircleUser, label: "Resume" },
+    { href: "https://drive.google.com/file/d/1wEWQLCBDz38Pf7ZzM1dzq73ipRmU6Rp_/view?usp=sharing", icon: CircleUser, label: "Resume" },
   ],
   contact: {
     email: "ayushmangarg929@gmail.com",
