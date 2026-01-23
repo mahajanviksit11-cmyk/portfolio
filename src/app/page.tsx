@@ -1,4 +1,4 @@
-'use client'
+"use client";
 import { CertificateCard } from "@/components/certificate-card";
 import BlurFade from "@/components/magicui/blur-fade";
 import BlurFadeText from "@/components/magicui/blur-fade-text";
@@ -50,10 +50,8 @@ export default function Page() {
     });
   };
 
-
   return (
     <main className="flex flex-col min-h-[100dvh] space-y-10">
-
       <section id="hero">
         <div className="mx-auto w-full max-w-2xl space-y-8">
           <div className="gap-2 flex justify-between">
@@ -80,7 +78,12 @@ export default function Page() {
         </div>
       </section>
 
-      <div data-aos="fade-up" data-aos-duration="300" data-aos-delay="200" className="AboutSection">
+      <div
+        data-aos="fade-up"
+        data-aos-duration="300"
+        data-aos-delay="200"
+        className="AboutSection"
+      >
         <section id="about">
           <BlurFade delay={BLUR_FADE_DELAY * 3}>
             <h2 className="text-xl font-bold">About</h2>
@@ -97,7 +100,12 @@ export default function Page() {
         </section>
       </div>
 
-      <div data-aos="fade-up" data-aos-duration="300" data-aos-delay="200" className="AboutSection">
+      <div
+        data-aos="fade-up"
+        data-aos-duration="300"
+        data-aos-delay="200"
+        className="AboutSection"
+      >
         <section id="work">
           <div className="flex min-h-0 flex-col gap-y-3">
             <BlurFade delay={BLUR_FADE_DELAY * 5}>
@@ -125,47 +133,12 @@ export default function Page() {
         </section>
       </div>
 
-      <div data-aos="fade-up" data-aos-duration="300" data-aos-delay="200" className="AboutSection">
-        <section id="projects">
-          <div className="space-y-16 my-12 w-full">
-            {/* Projects Delivered */}
-            <div className="space-y-8">
-              <BlurFade delay={BLUR_FADE_DELAY * 14}>
-                <div className="flex flex-col items-center justify-center space-y-4 text-center">
-                  <div className="space-y-2">
-                    <div className="inline-block rounded-lg bg-foreground text-background px-3 py-1 text-sm">
-                      Projects Delivered
-                    </div>
-                    <h2 className="text-xl font-bold tracking-tighter sm:text-3xl">
-                      Professional Work
-                    </h2>
-                  </div>
-                </div>
-              </BlurFade>
-              <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 max-w-4xl mx-auto">
-                {DATA.projects.delivered.map((project, id) => (
-                  <BlurFade
-                    key={project.title}
-                    delay={BLUR_FADE_DELAY * 15 + id * 0.05}
-                  >
-                    <ProjectCard
-                      title={project.title}
-                      description={project.description}
-                      techStack={project.techStack}
-                      coverImage={project.coverImage}
-                      images={project.images}
-                      onImageClick={() => handleImageClick(project.images, project.title)}
-                    />
-                  </BlurFade>
-                ))}
-              </div>
-            </div>
-          </div>
-        </section>
-      </div>
-
-
-      <div data-aos="fade-up" data-aos-duration="300" data-aos-delay="200" className="AboutSection">
+      <div
+        data-aos="fade-up"
+        data-aos-duration="300"
+        data-aos-delay="200"
+        className="AboutSection"
+      >
         <section id="education">
           <div className="flex min-h-0 flex-col gap-y-3">
             <BlurFade delay={BLUR_FADE_DELAY * 7}>
@@ -191,7 +164,12 @@ export default function Page() {
         </section>
       </div>
 
-      <div data-aos="fade-up" data-aos-duration="300" data-aos-delay="200" className="AboutSection">
+      <div
+        data-aos="fade-up"
+        data-aos-duration="300"
+        data-aos-delay="200"
+        className="AboutSection"
+      >
         <section id="skills">
           <div className="flex min-h-0 flex-col gap-y-3">
             <BlurFade delay={BLUR_FADE_DELAY * 9}>
@@ -208,7 +186,12 @@ export default function Page() {
         </section>
       </div>
 
-      <div data-aos="fade-up" data-aos-duration="300" data-aos-delay="200" className="AboutSection">
+      <div
+        data-aos="fade-up"
+        data-aos-duration="300"
+        data-aos-delay="200"
+        className="AboutSection"
+      >
         <section id="certificates">
           <div className="space-y-12 w-full py-12">
             <BlurFade delay={BLUR_FADE_DELAY * 11}>
@@ -241,28 +224,7 @@ export default function Page() {
         </section>
       </div>
 
-
-      <div data-aos="fade-up" data-aos-duration="300" data-aos-delay="200" className="AboutSection">
-        <section id="blogs">
-          <div className="space-y-12 w-full py-12">
-            <BlurFade delay={BLUR_FADE_DELAY * 11}>
-              <div className="flex space-y-2 flex-col items-center justify-center text-center">
-                <div className="inline-block rounded-lg bg-foreground text-background px-3 py-1 text-sm">
-                  Blogs
-                </div>
-                <h2 className="text-xl font-bold tracking-tighter sm:text-3xl">
-                  My Latest Blogs
-                </h2>
-              </div>
-            </BlurFade>
-            <BlurFade delay={BLUR_FADE_DELAY * 12}>
-              <ul className="mb-4 divide-y divide-dashed">
-                <Blogs />
-              </ul>
-            </BlurFade>
-          </div>
-        </section>
-      </div>
+      
 
       {/* Image Carousel Modal */}
       <ImageCarouselModal

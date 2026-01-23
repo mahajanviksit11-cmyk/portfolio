@@ -20,12 +20,6 @@ export function CertificateCard({
 }: Props) {
   return (
     <li className="relative ml-10 py-4">
-      <div className="absolute -left-16 top-2 flex items-center justify-center bg-white rounded-full">
-        <Avatar className="border size-12 m-auto">
-          <AvatarImage src={image} alt={title} className="object-contain" />
-          <AvatarFallback>{title[0]}</AvatarFallback>
-        </Avatar>
-      </div>
       <div className="flex flex-1 flex-col justify-start gap-1">
         {dates && (
           <time className="text-xs text-muted-foreground">{dates}</time>
@@ -39,13 +33,6 @@ export function CertificateCard({
             {description}
           </span>
         )}
-      </div>
-      <div className="mt-2 flex flex-row flex-wrap items-start gap-2">
-        <Link target="blank" href={links ?? "#"} >
-          <p className="text-xs ">
-            View Credential
-          </p>
-        </Link>
       </div>
     </li>
   );
